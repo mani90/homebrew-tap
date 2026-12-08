@@ -8,20 +8,20 @@ class Agentguard < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/mani90/agentguard/releases/download/v0.1.0/agentguard_0.1.0_darwin_arm64.tar.gz"
-      sha256 "c58a818f32de8e20cfcb77bac00f4df271566701b8e8bcc37b4c30adba702190"
+      sha256 "14c010cf7ca1359e49bd92c830da27bcba1379e23270872c08b970d13db9b370"
     else
       url "https://github.com/mani90/agentguard/releases/download/v0.1.0/agentguard_0.1.0_darwin_amd64.tar.gz"
-      sha256 "494c04e523461b7f32ab1f21156f2ae9ad3dab90abf9418aedbd2fb9acdf0af0"
+      sha256 "4697cd14bcb7339108ea42b48013e89db43d38a1d5fa190c3d0e11afd10b1c31"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/mani90/agentguard/releases/download/v0.1.0/agentguard_0.1.0_linux_arm64.tar.gz"
-      sha256 "fed657c8aa8b09a15d373eecd8690cbf0dccaf21334f059f5e2cdd8223378bde"
+      sha256 "0289ecbc0dc42c60e867b9cce7a9d0f3ee5ab8babc17dcc474b97fc06fec09b4"
     else
       url "https://github.com/mani90/agentguard/releases/download/v0.1.0/agentguard_0.1.0_linux_amd64.tar.gz"
-      sha256 "4598a3ed6f5126696494bbb48746459e48e92f088adee1c7dd54c38a2fea3c66"
+      sha256 "a8a8a165a6b442bbe778e92ed6cd58403ec4928e01049d5a8e6781e0dab520aa"
     end
   end
 
