@@ -2,26 +2,26 @@
 class Agentguard < Formula
   desc "Local proxy, live monitor, and validator for AI coding agents"
   homepage "https://github.com/mani90/agentguard"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/mani90/agentguard/releases/download/v0.2.0/agentguard_0.2.0_darwin_arm64.tar.gz"
-      sha256 "c1f144b1433eb1fe41bdd1f3708696b8346d4bad928af6b7350912e204d75c1c"
+      url "https://github.com/mani90/agentguard/releases/download/v0.3.0/agentguard_0.3.0_darwin_arm64.tar.gz"
+      sha256 "de0f7a61170b6d4a6e4da2f3133474df9ec80468c8aac313b3037971b19b32bb"
     else
-      url "https://github.com/mani90/agentguard/releases/download/v0.2.0/agentguard_0.2.0_darwin_amd64.tar.gz"
-      sha256 "ad92b70d7459208facb46ef11d7d5d1ba70759580e9bb79aa27c757be57b0892"
+      url "https://github.com/mani90/agentguard/releases/download/v0.3.0/agentguard_0.3.0_darwin_amd64.tar.gz"
+      sha256 "719a35d7b42d84405689828d1ebecf66225566926f50f9234629c6d46766ec67"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/mani90/agentguard/releases/download/v0.2.0/agentguard_0.2.0_linux_arm64.tar.gz"
-      sha256 "35e2c43fd32e91f967bf3b713ccd060e35b5604e5c38ce602bd82cde3f6c06be"
+      url "https://github.com/mani90/agentguard/releases/download/v0.3.0/agentguard_0.3.0_linux_arm64.tar.gz"
+      sha256 "4a77781db6bb9b9d0c81edcb125e64155a703846d95b67b50f4a32be8910833b"
     else
-      url "https://github.com/mani90/agentguard/releases/download/v0.2.0/agentguard_0.2.0_linux_amd64.tar.gz"
-      sha256 "898808f8d93118f0976277860931a5d3233ee3a4b709f937e0de4bd8f9c31e4b"
+      url "https://github.com/mani90/agentguard/releases/download/v0.3.0/agentguard_0.3.0_linux_amd64.tar.gz"
+      sha256 "f50a58b8c0feb7a8802bad9ba872d0573bb5855654a6a5bb57123f522aa0fb5b"
     end
   end
 
